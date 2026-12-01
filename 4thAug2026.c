@@ -1,3 +1,5 @@
+//Pattern Based:
+
 /*
 #include<stdio.h>
 int main(){

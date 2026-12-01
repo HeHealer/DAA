@@ -1,3 +1,4 @@
+//Quick Sort Using DAC:
 /*
 #include<stdio.h>
 void printarray(int a[], int size) {
@@ -39,7 +40,7 @@ int main(){
     printarray(a,n);
 }
 
-
+//Max Subarray Sum Using Brute Force:
 int maxSubarraySumOptimized(int arr[], int size) {
     int maxSum = arr[0];
     for (int i = 0; i < size; i++) {
@@ -60,7 +61,7 @@ int main() {
     printf("Maximum subarray sum is: %d\n", max_sum);
 }
 
-
+//Max Subarray Sum Using DAC:
 #include <stdio.h>
 int maxSubArraySum(int arr[], int low, int high) {
     if (low == high)

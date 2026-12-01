@@ -1,3 +1,4 @@
+//Second Largest:
 /*
 #include <stdio.h>
 int main() {
@@ -18,7 +19,7 @@ int main() {
     printf("Second largest element = %d", secondLargest);
 }
 
-
+//Second Smallest:
 #include <stdio.h>
 int main() {
     int arr[] = {10, 25, 15, 30, 20};

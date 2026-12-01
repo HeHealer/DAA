@@ -1,3 +1,4 @@
+//Min-Max using DAC:
 /*
 #include<stdio.h>
 void minmaxDAC(int arr[],int i,int j,int *min,int *max){
@@ -45,7 +46,7 @@ int main(){
     printf("Min: %d, Max: %d\n", min, max);
 }
 
-
+//Fibonacci Using DAC:
 #include <stdio.h>
 int fibonacciDAC(int n) {
     if (n == 0) {
@@ -69,7 +70,7 @@ int main() {
     printf("\n");
 }
 
-
+//Power Using DAC:
 #include <stdio.h>
 int powerDAC(int x, int n) {
     if (n == 0) {

@@ -1,3 +1,4 @@
+//Binary search using iteration:
 /*
 #include<stdio.h>
 int binarysearch(int arr[],int low,int high, int key){
@@ -30,7 +31,7 @@ int main(){
     }
 }
 
-
+//Binary Search Using Recursion:
 #include<stdio.h>
 int binarysearch(int arr[],int low,int high, int key){
     if(low>high){

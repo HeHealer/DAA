@@ -1,3 +1,4 @@
+//Celebrity Problem:
 #include <stdio.h>
 #define N 4
 int matrix[N][N] = {

@@ -1,3 +1,4 @@
+//Longest Common Subsequence:
 /*
 #include <stdio.h>
 #include <string.h>
@@ -55,6 +56,7 @@ int main() {
     findLCS(X, Y);
 }
 */
+
 
 #include <stdio.h>
 void matrix_chain_order(int p[], int n) {

@@ -1,3 +1,4 @@
+//Selection Sort:
 /*
 #include<stdio.h>
 void printarray(int a[], int size){
@@ -32,7 +33,7 @@ void selectionsort(int a[],int n){
     printarray(a,n);
 }
 
-
+//Insertion Sort:
 #include<stdio.h>
 void printarray(int a[], int n){
     int i;
@@ -61,36 +62,8 @@ int main(){
     insertionsort(a,n);
     printarray(a,n);
 }
-    
 
-#include<stdio.h>
-int binarysearch(int a[], int low, int high, int key){
-    while(low<=high){
-      int mid= low+(high-low)/2;
-      printf("mid: %d\n",mid);
-        if(a[mid]==key)
-            return mid;
-        if(key>a[mid])
-            low=mid+1;
-        else
-            high=mid-1;
-    }
-    return -1;
-}
-int main(){
-    int a[]={5,10,15,20,25,35,55,65};
-    int n = sizeof(a)/sizeof(a[0]);
-    int key=20;
-    int result=binarysearch(a,0,n-1,key);
-    if(result==-1){
-        printf("Not Found");
-    }
-    else{
-        printf("Element found at index: %d\n",result);
-    }
-}
-
-
+//Liner Search:
 #include<stdio.h>
 int linearsearch(int a[], int n, int key){
     for(int i=0; i<n; i++){
