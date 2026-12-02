@@ -1,13 +1,11 @@
 //Dijkstra:
-/*
 #include <stdio.h>
-#define V 9 
-#define INF 999999 
+#define V 9
+#define INF 999999
 int minDistance(int dist[], int sptSet[]) {
     int min = INF, min_index = -1;
     for (int v = 0; v < V; v++) {
-        // Using 0 as false
-        if (sptSet[v] == 0 && dist[v] <= min) {
+        if (sptSet[v] == 0 && dist[v] < min) {
             min = dist[v];
             min_index = v;
         }
@@ -17,11 +15,10 @@ int minDistance(int dist[], int sptSet[]) {
 void printSolution(int dist[]) {
     printf("Vertex \t Distance from Source\n");
     for (int i = 0; i < V; i++) {
-        if (dist[i] == INF) {
+        if (dist[i] == INF)
             printf("%d \t INF\n", i);
-        } else {
+        else
             printf("%d \t\t %d\n", i, dist[i]);
-        }
     }
 }
 void dijkstra(int graph[V][V], int src) {
@@ -34,11 +31,11 @@ void dijkstra(int graph[V][V], int src) {
     dist[src] = 0;
     for (int count = 0; count < V - 1; count++) {
         int u = minDistance(dist, sptSet);
-        if (u == -1 || dist[u] == INF) {
+        if (u == -1 || dist[u] == INF)
             break;
-        }sptSet[u] = 1;
+        sptSet[u] = 1;
         for (int v = 0; v < V; v++) {
-            if (sptSet[v] == 0 && graph[u][v] != 0 && dist[u] != INF && dist[u] + graph[u][v] < dist[v]) {
+            if (sptSet[v] == 0 && graph[u][v] > 0 && dist[u] != INF && dist[u] + graph[u][v] < dist[v]) {
                 dist[v] = dist[u] + graph[u][v];
             }
         }
@@ -55,11 +52,11 @@ int main() {
         { 0, 0, 4, 14, 10, 0, 2, 0, 0 },
         { 0, 0, 0, 0, 0, 2, 0, 1, 6 },
         { 8, 11, 0, 0, 0, 0, 1, 0, 7 },
-        { 0, 0, 2, 0, 0, 0, 6, 7, 0 } };
-
-    (graph, 0);
+        { 0, 0, 2, 0, 0, 0, 6, 7, 0 }
+    };
+    dijkstra(graph, 0);
+    return 0;
 }
-*/
 
 // Bellman Ford
 #include <limits.h>
