@@ -20,7 +20,6 @@ int main()
     char txt[] = "AABAACAADAABAAABAA";
     char pat[] = "AABA";
     search(pat, txt);
-    return 0;
 }
 
 //Rabin Karp
@@ -61,7 +60,6 @@ int main() {
     char pat[] = "AABA";
     int q = 101; 
     rabinKarpSearch(pat, txt, q);
-    return 0;
 }
 
 //KMP:
@@ -116,7 +114,5 @@ void KMPSearch(const char* pat, const char* txt) {
 int main() {
     char txt[] = "ABABDABACDABABCABAB";
     char pat[] = "ABABCABAB";
-    
     KMPSearch(pat, txt);
-    return 0;
 }

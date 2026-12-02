@@ -39,7 +39,6 @@ int main(void) {
             totalW += wt[i - 1];
         }
     printf("\nTotal weight = %d\nMaximum value = %d\n", totalW, dp[n][W]);
-    return 0;
 }
 
 //0/1 Knapsack using DP:
@@ -83,5 +82,4 @@ int main(void) {
             totalW += wt[i - 1];
         }
     printf("\nTotal weight = %d\nMaximum value = %d\n", totalW, dp[n][W]);
-    return 0;
 }

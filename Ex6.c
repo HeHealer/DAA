@@ -112,5 +112,4 @@ int main()
             { 1, 3, 4 }, { 1, 4, 6 }, { 3, 4, -1 },
             { 3, 5, 2 }, { 4, 5, -3 } };
     bellmanFord(graph, vertices, edges, 0);
-    return 0;
 }

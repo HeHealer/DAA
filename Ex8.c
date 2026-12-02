@@ -46,7 +46,6 @@ int main(void) {
     sumOfSubset(0, 0, total);
     if (found == 0) printf("No subset has sum %d.\n", target);
     else printf("\nTotal subsets found: %d\n", found);
-    return 0;
 }
 
 //N-Queen Using DP:
@@ -110,5 +109,4 @@ int main(void) {
         }
         printf("Total number of solutions for N = %d : %ld\n", n, solutions);
     }
-    return 0;
 }

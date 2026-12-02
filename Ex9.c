@@ -106,7 +106,6 @@ int main(void) {
         }
     printf("\nTotal weight = %d\nMaximum value = %d\nNodes generated = %ld\n", totalW, best, nodes);
     free(heap);
-    return 0;
 }
 
 //0/1 Knapsack Using Backtracking:
@@ -159,5 +158,4 @@ int main(void) {
             totalW += wt[i];
         }
     printf("\nTotal weight = %d\nMaximum value = %d\nNodes explored = %ld\n", totalW, best, nodes);
-    return 0;
 }
